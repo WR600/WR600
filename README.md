@@ -1,6 +1,6 @@
 
 <img width="1000" src="https://github.com/user-attachments/assets/0a05b5fa-7976-4a3c-bf7c-fe73cc4b731a"/>
-[ata](https://generalgrievous.atabook.org) 
+ [ata](https://generalgrievous.atabook.org) 
 
  [strawpage](https://jedihunter.straw.page) , [prns](https://pronouns.cc/@aspenmoorsm) 
   
