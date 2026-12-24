@@ -4,7 +4,8 @@
 ㅤ
 ㅤ
 
-![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ffredmcsm%2Ffredmcsm&label=villagers&labelColor=%23002c86&countColor=%2338e8fe&style=plastic)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ffredmcsm%2Ffredmcsm&label=villagers&labelColor=%23002c86&countColor=%2338e8fe&style=plastic)   ㅤ<img width="20" alt="1000166824" src="https://github.com/user-attachments/assets/3451d343-e7d1-429c-be91-a8616f7ffb27" />
+
 
 
 <p align="center"><img width="600" src="https://github.com/user-attachments/assets/8d4b70d3-ad16-413d-9342-95a14b3ca87e"/>
