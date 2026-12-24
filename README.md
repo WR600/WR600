@@ -5,7 +5,7 @@
 ㅤ
 
 <img width="20" alt="1000166828" src="https://github.com/user-attachments/assets/4fc3c4ed-39c1-42e1-abf6-b7d2163eb3dd"/>
-  ㅤ ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ffredmcsm%2Ffredmcsm&label=villagers&labelColor=%23002c86&countColor=%2338e8fe&style=plastic)     ㅤ <img width="20" alt="1000166827" src="https://github.com/user-attachments/assets/086d8604-adce-41e5-b811-53dbe34944af"/>
+  ㅤ  ![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2Ffredmcsm%2Ffredmcsm&label=villagers&labelColor=%23002c86&countColor=%2338e8fe&style=plastic)     ㅤ <img width="20" alt="1000166827" src="https://github.com/user-attachments/assets/086d8604-adce-41e5-b811-53dbe34944af"/>
 
 
 
