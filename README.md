@@ -12,8 +12,6 @@
 
   
 
-  [ata](https://fredmcsm.atabook.org)   ㅤ<img width="20" height="20" alt="1000166816" src="https://github.com/user-attachments/assets/a4760b39-8578-4288-a05a-efb6ed659b96"/>
-
-  ㅤ[strawpage](https://fredmcsm.straw.page/)  ㅤ<img width="20" alt="1000166819" src="https://github.com/user-attachments/assets/52f11ab7-102e-4f6b-b96f-5514838c6057"/>
+  [ata](https://fredmcsm.atabook.org)   ㅤ<img width="20" height="20" alt="1000166816" src="https://github.com/user-attachments/assets/a4760b39-8578-4288-a05a-efb6ed659b96"/>  ㅤ[strawpage](https://fredmcsm.straw.page/)  ㅤ<img width="20" alt="1000166819" src="https://github.com/user-attachments/assets/52f11ab7-102e-4f6b-b96f-5514838c6057"/>
   ㅤ[prns](https://pronouns.cc/@fredmcsm) 
 <img src="https://github.com/user-attachments/assets/1c4cc69f-85e8-4962-86db-62177b17c75e"/>
